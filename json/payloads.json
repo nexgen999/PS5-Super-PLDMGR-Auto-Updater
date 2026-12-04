@@ -33,14 +33,14 @@
       "checksum": "2b699d411079a21dba7c39a02993fc0fb21e52f434103e884a0c892fafe56b75"
     },
     {
-      "name": "Kstuff-A53 Sonic V1.4",
-      "filename": "kstuff-a53_SoNic_v1.4.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/1.4/kstuff-a53_SoNic_v1.4.elf",
-      "local_path": "payloads/ps5_kstuff/kstuff-a53_SoNic/1.4/kstuff-a53_SoNic_v1.4.elf",
+      "name": "Kstuff-A53 Sonic Vkstuffbackport",
+      "filename": "kstuff-a53_SoNic_vkstuffbackport.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_kstuff/kstuff-a53_SoNic/kstuffbackport/kstuff-a53_SoNic_vkstuffbackport.elf",
+      "local_path": "payloads/ps5_kstuff/kstuff-a53_SoNic/kstuffbackport/kstuff-a53_SoNic_vkstuffbackport.elf",
       "description": "SoNic variant of kstuff-a53.",
-      "version": "1.4",
+      "version": "kstuff+backport",
       "category": "PS5 Kstuff",
-      "checksum": "675bef691b1bd1ee14956409aa3947ef9fd52dc36034dbd18d7c55d469e08d23",
+      "checksum": "b82a95d9bbb9de067d90d0ec36efb912f9d0b0340fe8cfb7cf2d5c727d5d0310",
       "source": "https://github.com/Soonniicc/kstuff-a53/releases"
     },
     {
@@ -542,14 +542,14 @@
       "checksum": "0acf4a5edd0443a1540ee509cb1fb16bd4ba6d7533a53bd0992e6eaa76508494"
     },
     {
-      "name": "Ps5-Romm V1.4.4",
-      "filename": "ps5-romm_v1.4.4.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.4.4/ps5-romm_v1.4.4.elf",
-      "local_path": "payloads/ps5_emulator/ps5-romm/v1.4.4/ps5-romm_v1.4.4.elf",
+      "name": "Ps5-Romm V1.4.5",
+      "filename": "ps5-romm_v1.4.5.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_emulator/ps5-romm/v1.4.5/ps5-romm_v1.4.5.elf",
+      "local_path": "payloads/ps5_emulator/ps5-romm/v1.4.5/ps5-romm_v1.4.5.elf",
       "description": "ps5-romm for ps5",
-      "version": "v1.4.4",
+      "version": "v1.4.5",
       "category": "PS5 Emulator",
-      "checksum": "e8d8cc812c593b23e4733d0e5052e088b0b4d63c73a42eec90cad32e954dd8d3",
+      "checksum": "18b1683ec408a5541380b7ee203959969f8c3d45dfbfc93887fddf422cc99cb7",
       "source": "https://github.com/s0liton/ps5-romm/releases"
     },
     {
@@ -914,14 +914,14 @@
       "source": "https://github.com/nexgen999/evoX-CoreOS/raw/refs/heads/main/internal/payloads/ps5_utility/ghost-toothAPI/ghost-toothAPI.elf"
     },
     {
-      "name": "Pad2C V2.1.0",
-      "filename": "pad2c_v2.1.0.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/pad2c/v2.1.0/pad2c_v2.1.0.elf",
-      "local_path": "payloads/ps5_pad_utility/pad2c/v2.1.0/pad2c_v2.1.0.elf",
+      "name": "Pad2C V2.2.0",
+      "filename": "pad2c_v2.2.0.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_pad_utility/pad2c/v2.2.0/pad2c_v2.2.0.elf",
+      "local_path": "payloads/ps5_pad_utility/pad2c/v2.2.0/pad2c_v2.2.0.elf",
       "description": "Use the 8BitDo Ultimate 2C Wireless controller on a jailbroken PS5 as a second DualSense, through its 2.4G USB dongle - no Bluetooth.",
-      "version": "v2.1.0",
+      "version": "v2.2.0",
       "category": "PS5 Pad Utility",
-      "checksum": "876dbb00fb118c9aef30152d60e0e2c9eda3e3746b6e880293f86ff29ac6c4b1",
+      "checksum": "0a05fab160a53cc19e7e46e1f365eec55c38ae9f8019159091787b75d7722562",
       "source": "https://github.com/sub0x00001/pad2c/releases"
     },
     {
@@ -932,7 +932,7 @@
       "description": "Connect your Bluetooth controllers to your PS5 console.",
       "version": "Source-Fixe",
       "category": "PS5 Pad Utility",
-      "checksum": "16e4daa4e24f1fa2ac6ec65f1a2e2ca295fe604cbd8885e6a4ad035076603138",
+      "checksum": "e0ebac8ac1bd565cbc9070d914bb1ba735c32dcf1f169e90d06a8cacd71a0e62",
       "source": "https://github.com/nexgen999/evoX-CoreOS/blob/main/internal/payloads/ps5_pad_utility/AnyPad-PS5/v0.6.0/AnyPad-PS5_v0.6.0.elf"
     },
     {
@@ -1156,14 +1156,14 @@
       "source": "https://github.com/Michele-M-Media/PIZZA-HEN/releases"
     },
     {
-      "name": "Onionhen V0.9.0",
-      "filename": "onionHEN_v0.9.0.elf",
-      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v0.9.0/onionHEN_v0.9.0.elf",
-      "local_path": "payloads/ps5_hen_loader/onionHEN/v0.9.0/onionHEN_v0.9.0.elf",
+      "name": "Onionhen V1.0.0-Beta2",
+      "filename": "onionHEN_v1.0.0-beta2.elf",
+      "url": "https://nexgen999.github.io/evoX-CoreOS/payloads/ps5_hen_loader/onionHEN/v1.0.0-beta2/onionHEN_v1.0.0-beta2.elf",
+      "local_path": "payloads/ps5_hen_loader/onionHEN/v1.0.0-beta2/onionHEN_v1.0.0-beta2.elf",
       "description": "An all-in-one HEN and Toolbox for PlayStation 5.",
-      "version": "v0.9.0",
+      "version": "v1.0.0-beta2",
       "category": "PS5 HEN Loader",
-      "checksum": "1f1f7c883d5d998be1d95d7d80b718f85180f8156f257661b0f445a7c6b7c212",
+      "checksum": "1b9d2714729440f52a9e637f626027fa3ccfc8f3ebd56c723095ad4d6b31b922",
       "source": "https://github.com/aydencharles/onionHEN/releases"
     },
     {
